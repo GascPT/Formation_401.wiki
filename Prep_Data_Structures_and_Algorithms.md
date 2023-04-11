@@ -1,0 +1,8 @@
+# Data Structures and Algorithms
+
+## What is one of the more important things you should consider when deciding which data structure is best suited to solve a particular problem?
+One of the more important things to consider when deciding which data structure is best suited to solve a particular problem is the specific requirements of the problem. For example, if the problem requires fast lookup times for individual elements, a hash table or binary search tree may be a good choice. If the problem involves a lot of insertions and deletions, a linked list or dynamic array may be more appropriate. It's also important to consider factors such as memory usage, scalability, and ease of implementation.
+
+
+## How can we ensure that we’ll avoid an infinite recursive call stack?
+To ensure that we avoid an infinite recursive call stack, we can implement recursive algorithms with a base case that terminates the recursion. A base case is a condition that, when met, stops the recursive calls and returns a final result. It's important to ensure that the base case is well-defined and that the recursive function is making progress towards the base case with each recursive call. We can also optimize recursive algorithms by implementing tail recursion, which involves using the result of the current recursive call as the input for the next recursive call, effectively eliminating the need for a call stack.
