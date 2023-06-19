@@ -18,11 +18,11 @@ To prevent RCE attacks, it is crucial to follow secure coding practices, keep so
 
 ## Questions
 
-# You just got a new job as a Cyber Threat Analyst, how would you explain your role to a family member?
+### You just got a new job as a Cyber Threat Analyst, how would you explain your role to a family member?
 
 As a Cyber Threat Analyst, my job is to protect computer systems and networks from cyber threats and attacks. I analyze and monitor various security events and incidents to identify potential risks and vulnerabilities. I investigate and analyze the tactics, techniques, and procedures used by cybercriminals and hackers to gain unauthorized access or cause harm. By staying up to date with the latest threats and vulnerabilities, I help organizations develop strategies to prevent and mitigate cyber attacks, safeguard sensitive data, and ensure the security of their digital infrastructure.
 
-# Explain what makes PowerShell such an effective attack vector.
+### Explain what makes PowerShell such an effective attack vector.
 
 PowerShell is a powerful scripting language and automation framework developed by Microsoft. It is available by default on Windows operating systems and provides extensive access to system functions and resources. Unfortunately, this also makes it an attractive tool for attackers. Here's why PowerShell is considered an effective attack vector:
 
@@ -34,7 +34,7 @@ c. Evasion: Attackers often leverage PowerShell to bypass traditional security c
 
 d. Obfuscation: Attackers can obfuscate PowerShell scripts and commands to make them difficult to detect and analyze. By employing techniques such as encoding, encryption, and using unconventional syntax, attackers can evade signature-based detection mechanisms.
 
-# What are two things you can do to mitigate attacks that leverage PowerShell?
+### What are two things you can do to mitigate attacks that leverage PowerShell?
 
 a. Implement strong PowerShell execution policies: PowerShell execution policies allow you to control the execution of PowerShell scripts on a system. By setting strict execution policies, you can restrict the running of scripts to trusted and signed sources, limiting the potential for malicious scripts to execute. For example, you can set the execution policy to "Restricted" or "AllSigned" to minimize the risk of unauthorized or malicious scripts running on the system.
 
