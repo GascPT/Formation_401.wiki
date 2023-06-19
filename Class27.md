@@ -38,12 +38,12 @@ The use of PowerShell Empire typically falls within the "Command and Control" ph
 
 ### What are the four main components needed to pull off an attack using PS Empire?
 
-To pull off an attack using PowerShell Empire, the following four main components are typically involved:
+The PowerShell Empire framework consists of four main components:
 
-- Payload Generation: Attackers need to create a malicious payload or script using PowerShell Empire. This payload is designed to exploit vulnerabilities or execute specific actions on the target system.
+- Listener: The listener component is set up on the attacker's machine and acts as a command-and-control (C2) server. It listens for incoming connections and communications from compromised systems. Once a connection is established, the listener facilitates the communication between the attacker and the compromised system, allowing the attacker to execute commands and control the compromised system remotely.
 
-- Delivery Mechanism: Attackers employ various techniques to deliver the PowerShell Empire payload to the target system. This can include social engineering, phishing emails, compromised websites, or exploiting existing vulnerabilities.
+- Stager: The stager is responsible for initiating the initial connection between the compromised system and the attacker's listener. It is often delivered using various techniques, such as malicious documents, exploit kits, or social engineering. The stager is designed to be lightweight and stealthy, making it easier to bypass security defenses and establish the initial foothold on the target system.
 
-- Execution: Once the payload is delivered to the target system, it needs to be executed. Attackers may use various methods to initiate the execution, such as tricking the user into running a malicious script or exploiting system vulnerabilities.
+- Agent: Once the initial connection is established, an agent is deployed on the compromised system. The agent serves as the implant that provides persistent access to the compromised system. It allows the attacker to execute commands, gather information, perform reconnaissance, and carry out various post-exploitation activities on the compromised system. The agent runs in memory, making it more difficult to detect and eradicate.
 
-- Command and Control (C2): PowerShell Empire establishes a communication channel between the compromised system and the attacker's infrastructure, enabling the attacker to issue commands, control the compromised system, and exfiltrate data.
+- Modules: PowerShell Empire provides a wide range of modules that can be loaded and executed on the compromised systems. These modules offer various functionalities to the attacker, enabling actions such as lateral movement within the network, privilege escalation, data exfiltration, persistence mechanisms, and more. These modules are designed to exploit vulnerabilities and weaknesses in the compromised system to further the attacker's goals.
